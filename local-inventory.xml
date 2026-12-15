@@ -14,6 +14,11 @@
     <Reserved>0</Reserved>
     <Damaged>0</Damaged>
     <SafetyStock>5</SafetyStock>
+    <Price>500 INR</Price>
+    <SalePrice>499 INR</SalePrice>
+    <PickupMethod>buy</PickupMethod>
+    <PickupCost>49 INR</PickupCost>
+    <PickupSLA>same_day</PickupSLA>
     <SearchEngineProductId>31330677653568</SearchEngineProductId>
   </item>
 
@@ -31,6 +36,11 @@
     <Reserved>0</Reserved>
     <Damaged>0</Damaged>
     <SafetyStock>2</SafetyStock>
+    <Price>350 INR</Price>
+    <SalePrice>750 INR</SalePrice>
+    <PickupMethod>reserve</PickupMethod>
+    <PickupCost>99 INR</PickupCost>
+    <PickupSLA>multi_week</PickupSLA>
     <SearchEngineProductId>31330677686336</SearchEngineProductId>
   </item>
 
@@ -48,6 +58,11 @@
     <Reserved>0</Reserved>
     <Damaged>0</Damaged>
     <SafetyStock>1</SafetyStock>
+    <Price>400 INR</Price>
+    <SalePrice>699 INR</SalePrice>
+    <PickupMethod>ship_to_store</PickupMethod>
+    <PickupCost>49 INR</PickupCost>
+    <PickupSLA>next_day</PickupSLA>
     <SearchEngineProductId>27644989112384</SearchEngineProductId>
   </item>
 </feed>
